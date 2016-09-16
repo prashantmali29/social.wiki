@@ -1,0 +1,1 @@
+Basic Demo Application Spring Java Configuration with Angularjs.
